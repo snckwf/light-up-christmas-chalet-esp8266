@@ -7,6 +7,10 @@
 
 ![Light-up Christmas chalet on a log slice](images/cover.png)
 
+[![3D animation of the chalet turning on in the dark](images/christmas_chalet_en.gif)](video/christmas_chalet_en.mp4)
+
+**[Watch the full 30-second 3D animation](video/christmas_chalet_en.mp4)**
+
 A snowy log cabin, three decorated fir trees and a stone path, all sitting on a slice of log. When the room gets dark the fireplace lights up behind the windows, followed by the spotlights in the snow, the trees and the coloured lights.
 
 It uses **100 LEDs** driven by an ESP8266. The trees are printed in green with thin walls: four white LEDs inside make each one glow, and 26 small lights come out of its branches. There is nothing to set up, the chalet turns on and off by itself.
@@ -165,9 +169,10 @@ Hole sizes for socket, switch and boards are parameters at the top of `source/ch
 | `firmware/` | Arduino sketch for the D1 mini |
 | `guides/` | guides in English and Italian |
 | `images/` | renders and wiring diagrams |
+| `video/` | 3D animation, English and Italian |
 | `downloads/` | zip packages and a preview STL with all the parts |
 
-Last modified: 25/12/2026
+Last modified: 28/12/2026
 
 ## See also
 
